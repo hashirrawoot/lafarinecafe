@@ -1,0 +1,162 @@
+<html>
+<head>
+<title> My title</title>
+</head>
+
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Farine Cafe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#ffffff;
+--text:#333;
+--card:#f9f9f9;
+--primary:#d97706;
+}
+
+.dark{
+--bg:#121212;
+--text:#f5f5f5;
+--card:#1e1e1e;
+}
+
+body{
+font-family:Poppins;
+background:var(--bg);
+color:var(--text);
+margin:0;
+transition:0.3s;
+}
+
+/* NAV */
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:var(--card);
+position:fixed;
+width:100%;
+top:0;
+}
+
+.toggle{
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:url('https://images.openai.com/static-rsc-4/m_29bkYeFYitXneOAiquso5Eh0bAtb7UMhXaPadlJ3G9wQXNJAt6bZUACYKx7CJsRYCtL_9BYzTThSkZad25Z11gu2sXHM357wD0_4j-lFvctGzlMPzPYlFaDZNM_WR0U2XpXZbdO1CtwPkCTPtXDISQBZLcU2YjRR1XSi-P-Yz8BmZDQmYfKVuzjU9FVIf0?purpose=fullsize') center/cover;
+color:#fff;
+}
+
+.btn{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+margin:10px;
+cursor:pointer;
+}
+
+.primary{background:var(--primary);color:#fff;}
+.secondary{background:#25D366;color:#fff;} /* WhatsApp */
+.call{background:#2563eb;color:#fff;} /* Call */
+
+/* SECTION */
+.section{padding:80px 20px;text-align:center;}
+
+.card{
+background:var(--card);
+padding:15px;
+margin:10px;
+border-radius:10px;
+}
+
+/* FLOAT BUTTONS */
+.floating{
+position:fixed;
+right:20px;
+bottom:20px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.floating a{
+padding:12px 15px;
+border-radius:50px;
+color:#fff;
+text-decoration:none;
+font-size:14px;
+}
+
+.whatsapp{background:#25D366;}
+.callbtn{background:#2563eb;}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="navbar">
+<div><b>La Farine</b></div>
+<div class="toggle" onclick="toggleDark()">🌙</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<h1>La Farine Cafe</h1>
+<p>4.7 ⭐ Cozy Cafe in Kharghar</p>
+
+<a href="https://wa.me/919869053023" class="btn secondary">Order on WhatsApp</a>
+<a href="tel:09869053023" class="btn call">Call Now</a>
+
+</div>
+</div>
+
+<!-- MENU -->
+<div class="section">
+<h2>Popular Items</h2>
+
+<div class="card">
+<h3>Rose Pasta</h3>
+<p>₹350</p>
+</div>
+
+<div class="card">
+<h3>Cheesecake</h3>
+<p>₹280</p>
+</div>
+
+</div>
+
+<!-- FLOAT BUTTONS -->
+<div class="floating">
+<a href="https://wa.me/919869053023" class="whatsapp">💬</a>
+<a href="tel:09869053023" class="callbtn">📞</a>
+</div>
+
+<script>
+function toggleDark(){
+document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
